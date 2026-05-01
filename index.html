@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>iMaktab - Interaktiv ta'lim platformasi</title>
+
+    <meta name="description" content="iMaktab - HTML, CSS va JavaScript bo'yicha interaktiv ta'lim platformasi. Zamonaviy online darslar va amaliy mashg'ulotlar.">
+
+    <meta name="author" content="iMaktab">
+
+    <!-- Open Graph (social media preview) -->
+    <meta property="og:title" content="iMaktab - Interaktiv ta'lim platformasi">
+    <meta property="og:description" content="HTML, CSS va JavaScript darslari uchun zamonaviy platforma">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="navbar">
+    <div class="logo">iMaktab</div>
+
+    <nav>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Bosh sahifa</a></li>
+            <li><a href="about.html">Haqida</a></li>
+            <li><a href="lessons.html">Darslar</a></li>
+        </ul>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+</header>
+
+<!-- MAIN -->
+<main>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="overlay">
+        <h1>iMaktab</h1>
+        <p>Interaktiv ta'lim platformasi</p>
+
+        <a href="#courses" class="btn">Boshlash</a>
+    </div>
+</section>
+
+<!-- COURSES -->
+<section class="courses" id="courses">
+
+    <h2>Darslar</h2>
+
+    <div class="container">
+
+        <article class="card">
+            <h3>HTML</h3>
+            <p>Web sahifa strukturasini o‘rganish</p>
+        </article>
+
+        <article class="card">
+            <h3>CSS</h3>
+            <p>Dizayn va chiroyli UI yaratish</p>
+        </article>
+
+        <article class="card">
+            <h3>JavaScript</h3>
+            <p>Interaktivlik va logika</p>
+        </article>
+
+    </div>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer style="text-align:center; padding:20px; background:#2c3e50; color:white;">
+    © 2026 iMaktab. Barcha huquqlar himoyalangan.
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
